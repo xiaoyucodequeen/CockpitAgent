@@ -1,0 +1,13 @@
+{
+  "_example_only": true,
+  "mappings": {
+    "ArtificialInitialPage": {
+      "page_ids": [
+        "artificial_page"
+      ],
+      "page_names": [
+        "Artificial page"
+      ]
+    }
+  }
+}

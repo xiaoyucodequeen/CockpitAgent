@@ -1,0 +1,27 @@
+{
+  "_example_only": true,
+  "camera_matrix": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "distortion_coefficients": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

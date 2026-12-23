@@ -1,0 +1,17 @@
+[
+  {
+    "messages": [
+      {
+        "role": "user",
+        "content": "<image>\nClick the artificial button."
+      },
+      {
+        "role": "assistant",
+        "content": "Action: click(start_box='<|box_start|>(500,500)<|box_end|>')"
+      }
+    ],
+    "images": [
+      "images/artificial_button.png"
+    ]
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "_example_only": true,
+  "source_directory": "source",
+  "images": [],
+  "regions": {
+    "mode_tabs": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "park_in_tab": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "park_out_tab": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "park_out_left": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "park_out_straight": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "park_out_right": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "park_in_start": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "park_out_start": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "start_button_operation_glyph": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "completion_status": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "parking_space_panel": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "selected_p_example": [
+      0,
+      0,
+      1000,
+      1000
+    ]
+  },
+  "thresholds": {
+    "blue_hsv_lower": 0.5,
+    "blue_hsv_upper": 0.5,
+    "selected_direction_margin": 0.5,
+    "start_enabled_template_score": 0.5,
+    "green_hsv_lower": 0.5,
+    "green_hsv_upper": 0.5,
+    "completion_green_ratio": 0.5,
+    "completion_template_score": 0.5,
+    "parking_page_template_score": 0.5,
+    "operation_glyph_template_score": 0.5,
+    "operation_glyph_margin": 0.5
+  }
+}

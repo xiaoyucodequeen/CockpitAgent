@@ -1,0 +1,1 @@
+ArtificialButton: an invented example element, not a measured vehicle annotation.
